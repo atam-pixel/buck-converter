@@ -20,7 +20,11 @@ A step-down DC-DC converter I'm designing and building over winter break: hand c
 - At startup the output overshoots to about **8.8 V** because the inductor and capacitor ring. A real build needs soft-start and closed-loop control.
 
 ![Schematic](sim/buck_schematic.png)
-![Output voltage](sim/buck_vout.png)
+![Output at D = 0.417 (4.8 V)](sim/buck_vout.png)
+
+![Schematic at D = 0.433](sim/buck_schematic_5v.png)
+
+![Output at D = 0.433 (5.0 V)](sim/buck_vout_5V.png)
 
 ## Files
 - `tools/buck_calc.py`: duty cycle and ripple current at 25 to 200 kHz
